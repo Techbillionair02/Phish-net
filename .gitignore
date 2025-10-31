@@ -28,5 +28,5 @@ build/
 dist/
 *.egg-info/
 
-# Optional: ignore JSON result files unless you sanitize them
+# Optional: ignore JSON result files unless sanitized
 # *.json

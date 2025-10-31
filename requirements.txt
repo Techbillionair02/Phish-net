@@ -1,0 +1,5 @@
+
+chardet
+pandas
+scikit-learn
+matplotlib
